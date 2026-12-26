@@ -1,0 +1,1 @@
+{"name":"zone-ai-store","private":true,"version":"1.0.0","type":"module","scripts":{"test":"node --test tests/frontend.test.js","check":"node --check public/assets/app.js && node --check public/assets/utils.js"}}
